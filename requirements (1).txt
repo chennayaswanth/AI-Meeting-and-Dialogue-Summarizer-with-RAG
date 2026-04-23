@@ -1,0 +1,12 @@
+transformers
+torch
+gradio
+langchain
+langchain-community
+langchain-text-splitters
+faiss-cpu
+sentence-transformers
+pypdf
+accelerate
+evaluate
+rouge_score
